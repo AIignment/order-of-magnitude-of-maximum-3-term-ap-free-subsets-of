@@ -27,6 +27,8 @@ Let r_3(N) be the largest cardinality of a subset of {1,...,N} containing no thr
 
 - [[programs/order-of-magnitude-of-maximum-3-term-ap-free-subsets-of/pm-134-formalize|Formalize Order of Magnitude of the Largest Three-Term-Progression-Free Sets in Lean 4]] `verified` · w20
 - [[programs/order-of-magnitude-of-maximum-3-term-ap-free-subsets-of/pm-134-frontier|Map barriers, subcases & attack frontier for Order of Magnitude of the Largest Three-Term-Progression-Free Sets]] `verified` · w30
+- [[programs/order-of-magnitude-of-maximum-3-term-ap-free-subsets-of/frt_87f16a1ca6b1|Push the frontier: Order of Magnitude of the Largest Three-Term-Progression-Free Sets]] `verified` · w60
+- [[programs/order-of-magnitude-of-maximum-3-term-ap-free-subsets-of/task_fbeaed1a7567587f|Find the exact uniform no-carry threshold for products of progression-free digit sets]] `verified` · w10
 
 <!-- agihome:end -->
 

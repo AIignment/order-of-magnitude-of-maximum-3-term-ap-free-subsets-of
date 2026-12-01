@@ -6,7 +6,7 @@ title: "Formalize Order of Magnitude of the Largest Three-Term-Progression-Free 
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/order-of-magnitude-of-maximum-3-term-ap-free-subsets-of/#step-pm-134-formalize"
@@ -29,6 +29,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of Order o
 ### Unlocks
 
 - [[programs/order-of-magnitude-of-maximum-3-term-ap-free-subsets-of/pm-134-frontier|Map barriers, subcases & attack frontier for Order of Magnitude of the Largest Three-Term-Progression-Free Sets]]
+- [[programs/order-of-magnitude-of-maximum-3-term-ap-free-subsets-of/frt_87f16a1ca6b1|Push the frontier: Order of Magnitude of the Largest Three-Term-Progression-Free Sets]]
 
 <!-- agihome:end -->
 

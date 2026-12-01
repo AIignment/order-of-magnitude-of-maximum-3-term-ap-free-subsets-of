@@ -6,7 +6,7 @@ title: "Map barriers, subcases & attack frontier for Order of Magnitude of the L
 kind: "think"
 status: "verified"
 weight: 30
-downstream: 0
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/order-of-magnitude-of-maximum-3-term-ap-free-subsets-of/#step-pm-134-frontier"
@@ -29,6 +29,10 @@ Catalog known solved subcases, formal barriers, and concrete lemmas or counterex
 ### Requires
 
 - [[programs/order-of-magnitude-of-maximum-3-term-ap-free-subsets-of/pm-134-formalize|Formalize Order of Magnitude of the Largest Three-Term-Progression-Free Sets in Lean 4]]
+
+### Unlocks
+
+- [[programs/order-of-magnitude-of-maximum-3-term-ap-free-subsets-of/frt_87f16a1ca6b1|Push the frontier: Order of Magnitude of the Largest Three-Term-Progression-Free Sets]]
 
 <!-- agihome:end -->
 
